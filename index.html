@@ -473,46 +473,40 @@
 
                         <h4 class="project-title">Knowledge Loop</h4>
                         <p class="project-summary">
-                            Evolved over 11 phases from a newsletter summarizer into a portable 20-skill pipeline with 6 cross-platform sub-agent personas synced across Antigravity, Claude Code, and Codex. Sources are processed in parallel into Answer-First Pyramid reports designed for fast triage, scored against an anti-gaming rubric with 5 typed action archetypes, and published automatically to a Discord Forum via a local FastMCP server.
+                            It started with one everyday problem: 10–15 AI and engineering newsletters a day that I never had time to read. Over eight months and 11 iterations, it grew from a script into a system, and then into a platform other people can run.
                             <br><br>
-                            The repository uses a separated Data Repo architecture: all reusable skills, personas, lifecycle hooks, and hygiene tests live cleanly in the public repo, while personal goals, reports, and learned preferences stay isolated in a private Data Repo.
+                            Each stage was driven by something that broke or slowed down in daily use. Every change is written up as an RFC or root-cause analysis (27 and 24 so far) and told in full in the Evolution Log.
                         </p>
 
-                        <!-- Multi-Agent Content Pipeline Console -->
+                        <!-- Script → System → Platform Timeline -->
                         <div class="scorecard-panel">
                             <div class="scorecard-header">
-                                <span>Pipeline Stage</span>
-                                <span>Output</span>
+                                <span>Stage</span>
+                                <span>What It Became</span>
                             </div>
                             <div class="scorecard-row">
                                 <div class="scorecard-label">
-                                    <span>⚡ Parallel Ingestion</span>
+                                    <span>📜 Script · Mar–Apr</span>
                                 </div>
-                                <div class="scorecard-val val-cyan">Newsletters, YouTube, Threads &amp; web articles across 6 synced personas</div>
+                                <div class="scorecard-val val-cyan">Gmail newsletter summarizer, extended to Threads, YouTube &amp; web articles</div>
                             </div>
                             <div class="scorecard-row">
                                 <div class="scorecard-label">
-                                    <span>📐 Answer-First Reports</span>
+                                    <span>⚙️ System · May–Oct</span>
                                 </div>
-                                <div class="scorecard-val val-score">v5.0 pyramid (~25-line Screen 1 + per-topic &lt;details&gt; deep dives)</div>
+                                <div class="scorecard-val val-score">Parallel multi-agent pipeline · graded suggestions · Discord delivery · 8–15 min runs</div>
                             </div>
                             <div class="scorecard-row">
                                 <div class="scorecard-label">
-                                    <span>🛡️ Action &amp; Rubric Gate</span>
+                                    <span>🌐 Platform · Nov</span>
                                 </div>
-                                <div class="scorecard-val val-pass">5 action archetypes, takeaway bypass &amp; anti-gaming rubric grading</div>
+                                <div class="scorecard-val val-pass">Portable open-source repo · 20 skills · private data kept separate · zero-PII checks</div>
                             </div>
                             <div class="scorecard-row">
                                 <div class="scorecard-label">
-                                    <span>💬 Discord Delivery</span>
+                                    <span>🔁 Next</span>
                                 </div>
-                                <div class="scorecard-val val-indigo">Local FastMCP server → Forum threads, PNG tables &amp; .md archives</div>
-                            </div>
-                            <div class="scorecard-row">
-                                <div class="scorecard-label">
-                                    <span>🔒 Separated Data Repo</span>
-                                </div>
-                                <div class="scorecard-val val-memory">20 public skills &amp; guard hooks decoupled from private $DATA_REPO</div>
+                                <div class="scorecard-val val-memory">Moving mechanical steps &amp; anti-gaming rules from prompts into deterministic code</div>
                             </div>
                         </div>
 
